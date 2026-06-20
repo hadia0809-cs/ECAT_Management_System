@@ -1,0 +1,69 @@
+# Build results
+
+bin/
+obj/
+
+# Visual Studio files
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# NuGet packages
+
+packages/
+
+# Logs
+
+*.log
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# ReSharper
+
+_ReSharper*/
+*.DotSettings.user
+
+# Publish output
+
+publish/
+
+# SQL Server LocalDB
+
+*.mdf
+*.ldf
+
+# Windows thumbnails
+
+Thumbs.db
+Desktop.ini
+
+# Generated files
+
+Generated Files/
+
+# Test Results
+
+TestResults/
+
+# Backup files
+
+Backup*/
+*.bak
+
+# Application-specific settings
+
+appsettings.Development.json
